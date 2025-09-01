@@ -1,0 +1,29 @@
+<html>
+<head>
+<title> ONTAKU </title></head>
+<body bgcolor="red">
+<center><imgnb src="https://th.bing.com/th/id/OIP.MWJANTDsQWG7NgPSvwndewHaCv?w=308&h=129&c=7&r=0&o=7&pid=1.7&rm+3" aLT="This is a image" hieght="150" width="600"></center>
+<center><h1>MENU</h1></cemter>
+<ol>
+<li> Main Course</li>
+<ul>
+<li> Shahi Paneer </li>
+<li> Butter Chicken </li>
+<li> Makhani Dal </li>
+</ul> br
+<li> Beverages </li>  
+<ul>
+<li> Coke </li>
+<li> Pepsi </li>
+<li> Fanta </li>
+</ul> br
+<li> Italian </li>
+<ul>
+<li> Pasta </li>
+<li> Pizza </li>
+<li> Macroni </li>
+</ul>
+</ol>
+<center><img src="https://th.bing.com/th/id/OIP.y70xOPffjHyEg1OLf97n7gHaHc7w=188&h=189&c=7&r=080-7&pid=1.7&rm=3" width="400" height="150"></center>
+</html>
+</body>
